@@ -130,7 +130,9 @@ globalThis.SoulCore_interceptGeneration = async function(chat, contextSize, abor
     else if (settings.injectionPosition === 'bottom') chat.push(msg);
     else insertAtDepth(chat, msg, settings.depth);
 };
-globalThis.SoulCore_init = function() {
+// SillyTavern lifecycle hooks are imported as named exports from this module.
+// Keep the global alias as a compatibility fallback for older interceptor loaders.
+export function SoulCore_init() {
     if (panelReady) return;
     panelReady = true;
     setTimeout(renderPanel, 800);
@@ -141,7 +143,8 @@ globalThis.SoulCore_init = function() {
         const received = names.MESSAGE_RECEIVED || 'message_received';
         if (events?.on) events.on(received, () => maybeAutoMemory());
     } catch (e) { console.warn('[SoulCore] Event hook unavailable', e); }
-};
+}
+globalThis.SoulCore_init = SoulCore_init;
 async function maybeAutoMemory() {
     if (!settings.enabled || !settings.autoMemory || !settings.memoryEnabled) return;
     const ctx = SillyTavern.getContext();

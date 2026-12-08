@@ -1,10 +1,10 @@
 {
-  "display_name": "SoulCore — 独立人格与成长系统",
+  "display_name": "SoulCore — 自主决策与独立人格系统",
   "loading_order": 999,
   "js": "index.js",
   "css": "style.css",
   "author": "SoulCore",
-  "version": "0.3.2",
+  "version": "0.4.1",
   "homePage": "https://github.com/yspyan/SoulCore",
   "auto_update": true,
   "generate_interceptor": "SoulCore_interceptGeneration",

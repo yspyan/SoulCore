@@ -1,0 +1,8 @@
+#soulcore_settings { margin: 8px 0; }
+#soulcore_settings .inline-drawer-content { padding: 8px; }
+#soulcore_settings label:not(.checkbox_label) { display:block; margin:8px 0; }
+#soulcore_settings input:not([type=checkbox]), #soulcore_settings select, #soulcore_settings textarea { width:100%; margin-top:4px; }
+#soulcore_settings textarea { resize:vertical; }
+#soulcore_settings .sc_buttons { display:flex; flex-wrap:wrap; gap:6px; margin:10px 0; }
+#soulcore_settings small { opacity:.75; display:block; line-height:1.45; }
+#soulcore_settings #sc_status { margin-top:8px; color:var(--SmartThemeQuoteColor); }

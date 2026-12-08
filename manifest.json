@@ -1,0 +1,14 @@
+{
+  "display_name": "SoulCore — 独立人格与成长系统",
+  "loading_order": 999,
+  "js": "index.js",
+  "css": "style.css",
+  "author": "SoulCore",
+  "version": "0.2.0",
+  "homePage": "https://github.com/",
+  "auto_update": false,
+  "generate_interceptor": "SoulCore_interceptGeneration",
+  "hooks": {
+    "activate": "SoulCore_init"
+  }
+}

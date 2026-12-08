@@ -4,7 +4,7 @@
   "js": "index.js",
   "css": "style.css",
   "author": "SoulCore",
-  "version": "0.2.1",
+  "version": "0.3.2",
   "homePage": "https://github.com/yspyan/SoulCore",
   "auto_update": true,
   "generate_interceptor": "SoulCore_interceptGeneration",
